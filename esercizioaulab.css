@@ -1,0 +1,23 @@
+ h1{ font-family: "Roboto", sans-serif}
+ body{background-image: url(sfondo.jpg);}
+ .navbar{color: white; font-weight: 900;}
+ nav{display: flex; align-items: center;justify-content: space-around;}
+ .bottone{margin-right: 10vh;background-color: yellow; border-radius: 10vh; width: 20vh;padding: 10px 5px; font-weight: 900;}
+ .white{color:white; position: absolute; margin-top: 10vh;}
+ .yellow{color: yellow; position: absolute;margin-top: 10vh;margin-left: 7vh;}
+ .articolo{color: yellow;font-size: 15px; margin-top: 15vh;margin-left: 15vh;}
+ .blog{color: white; margin-left: 15vh; }
+ .immagine{max-height: 250px; border-radius: 20px; margin-left: 15vh;}
+ .data{color: yellow; margin-left: 15vh; margin-top: 2vh; font-size: 2vh;}
+ .scritto{color: white; margin-left: 15vh;}
+ section{display: flex;}
+ p{color:yellow; padding-left: 50vh;display: none;}
+ article:hover p{display: inline-block;}
+ article{font-family: "Oswald", sans-serif;}
+ button:hover{background-color:orange;}
+ .immagine:hover{transform: scale(1.2);}
+
+
+
+
+
